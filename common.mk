@@ -182,6 +182,10 @@ PRODUCT_PACKAGES += \
     init.target.rc \
     ueventd.qcom.rc
 
+# Launcher
+PRODUCT_PACKAGES += \
+    NexusLauncherOverlay
+
 # Lights
 PRODUCT_PACKAGES += \
     android.hardware.light-service.lineage
