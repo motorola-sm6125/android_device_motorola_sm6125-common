@@ -55,7 +55,9 @@ blob_fixups: blob_fixups_user_type = {
     'system_ext/priv-app/ims/ims.apk': blob_fixup()
         .apktool_patch('ims-patches'),
     'vendor/lib/hw/camera.trinket.so': blob_fixup()
+        .add_needed('libcamera_shim.so')
         .replace_needed('android.frameworks.displayservice@1.0.so', 'lineage.frameworks.displayservice@1.0.so')
+        .binary_regex_replace(b'_ZN7android17CameraHalWatchdog12AutoWatchdog13startWatchdogEv', b'_ZN7android17CameraHalWatchdog12AutoWatchdog13startWatchhogEv')
         .binary_regex_replace(b'7android10frameworks14displayservice', b'7lineage10frameworks14displayservice')
         .binary_regex_replace(_displayservice_unresolved, lambda m: _displayservice_ping.ljust(len(m.group(0)), b'\x00'))
         .binary_regex_replace(b'libthermalclient', b'libthermapclient'),
