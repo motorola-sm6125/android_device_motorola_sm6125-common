@@ -57,7 +57,8 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib/hw/camera.trinket.so': blob_fixup()
         .replace_needed('android.frameworks.displayservice@1.0.so', 'lineage.frameworks.displayservice@1.0.so')
         .binary_regex_replace(b'7android10frameworks14displayservice', b'7lineage10frameworks14displayservice')
-        .binary_regex_replace(_displayservice_unresolved, lambda m: _displayservice_ping.ljust(len(m.group(0)), b'\x00')),
+        .binary_regex_replace(_displayservice_unresolved, lambda m: _displayservice_ping.ljust(len(m.group(0)), b'\x00'))
+        .binary_regex_replace(b'libthermalclient', b'libthermapclient'),
     'vendor/lib/libmmcamera_faceproc.so': blob_fixup()
         .clear_symbol_version('__aeabi_memcpy')
         .clear_symbol_version('__aeabi_memset')
