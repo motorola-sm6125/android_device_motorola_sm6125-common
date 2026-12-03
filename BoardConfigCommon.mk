@@ -63,6 +63,7 @@ BOARD_KERNEL_CMDLINE += console=null androidboot.hardware=qcom lpm_levels.sleep_
 BOARD_KERNEL_CMDLINE += msm_rtb.filter=0x237 service_locator.enable=1 swiotlb=1 loop.max_part=7
 BOARD_KERNEL_CMDLINE += cgroup.memory=nokmem,nosocket androidboot.init_fatal_reboot_target=recovery
 BOARD_KERNEL_CMDLINE += androidboot.usbcontroller=4e00000.dwc3 firmware_class.path=/vendor/firmware_mnt/image
+BOARD_KERNEL_CMDLINE += androidboot.boot_devices=soc/4744000.sdhci
 TARGET_KERNEL_SOURCE := kernel/motorola/sm6125
 TARGET_KERNEL_CONFIG := vendor/trinket-perf_defconfig vendor/mot-trinket.config
 
