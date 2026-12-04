@@ -8,5 +8,8 @@ audio.sys.routing.latency=0
 # eBPF
 ro.bpf.kver_override=5.10.239
 
+# Motorola
+ro.mot.build.customerid=retail
+
 # RIL
 ro.telephony.block_binder_thread_on_incoming_calls=false
