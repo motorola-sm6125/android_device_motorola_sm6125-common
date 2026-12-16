@@ -6,7 +6,7 @@ audio.sys.offload.pstimeout.secs=3
 audio.sys.routing.latency=0
 
 # eBPF
-ro.bpf.kver_override=5.10.239
+ro.bpf.kver_override=5.15.208
 
 # Motorola
 ro.mot.build.customerid=retail
