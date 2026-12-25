@@ -229,7 +229,7 @@ PRODUCT_COPY_FILES += \
 
 # RFS MSM MPSS symlinks
 PRODUCT_PACKAGES += \
-    rfs_msm_mpss_readonly_fsg_symlink
+    rfs_msm_mpss_readonly_vendor_fsg_symlink
 
 # Sensors
 PRODUCT_PACKAGES += \
